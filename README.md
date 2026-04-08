@@ -1,1 +1,4 @@
 # Budget_app
+The Budget Planner and Expense Analyser is a full-stack web application developed to help individuals manage their monthly finances in a structured and efficient manner. The system allows users to create budget limits for spending categories such as Food, Transport, Rent, and Entertainment, and record actual expenses against those categories in real time.
+The application is built using Node.js and Express.js for the backend REST API, MySQL as the relational database for persistent data storage, and plain HTML, CSS, and JavaScript for the frontend interface. The project follows a three-tier architecture that clearly separates the presentation, application, and data layers.
+Key features of the system include month-wise budget filtering, real-time progress tracking, status indicators that alert users when spending approaches or exceeds the set limit, and full create and delete operations for both budgets and expense
